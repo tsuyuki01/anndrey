@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anndrey & Julia — Amizade de Irmões</title>
+  <meta name="description" content="Site com abas celebrando a amizade gigante de Anndrey e Julia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">AJ</div>
+      <div class="titles">
+        <h1>Anndrey & Julia</h1>
+        <p class="subtitle">amizade gigante — como <strong>irmões</strong> 💜</p>
+      </div>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="Navegação por abas">
+      <button class="tab-btn" role="tab" aria-controls="inicio" aria-selected="true" data-tab="inicio">Início</button>
+      <button class="tab-btn" role="tab" aria-controls="historia" aria-selected="false" data-tab="historia">História</button>
+      <button class="tab-btn" role="tab" aria-controls="momentos" aria-selected="false" data-tab="momentos">Momentos</button>
+      <button class="tab-btn" role="tab" aria-controls="qualidades" aria-selected="false" data-tab="qualidades">Qualidades</button>
+      <button class="tab-btn" role="tab" aria-controls="mural" aria-selected="false" data-tab="mural">Mural</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Início -->
+    <section id="inicio" class="tab-panel active" role="tabpanel" aria-labelledby="tab-inicio">
+      <article class="card hero">
+        <div class="hero-text">
+          <span class="badge">amizade gigante</span>
+          <h2>Mais que amigos: irmões de coração</h2>
+          <p class="lead">
+            Eles se entendem no olhar, riem das mesmas bobagens e seguram a barra nos dias difíceis.
+            Uma amizade com <b>lealdade</b>, <b>confiança</b> e <b>parceria</b> pra vida toda.
+          </p>
+          <div class="stats">
+            <div class="stat"><b>∞</b><small>conversas e risadas</small></div>
+            <div class="stat"><b>2</b><small>corações parceiros</small></div>
+            <div class="stat"><b>100%</b><small>lealdade</small></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="orb orb-3"></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- História -->
+    <section id="historia" class="tab-panel" role="tabpanel" aria-labelledby="tab-historia">
+      <article class="card">
+        <h3>Como tudo começou</h3>
+        <p>
+          Um negro viu um branco e os 2 começaram a colher algodão junto
+          e o branco chamado anndrey parou de escravizar a coitada
+          dita chamada ''julia'' e assim se deu inicio a grande
+          amizade de 2 negros'. <b>tudo meu nada seu.</b>
+        </p>
+      </article>
+      <div class="grid-2">
+        <article class="card">
+          <h4>Coisas que aproximam</h4>
+          <ul class="list">
+            <li>Humor parecido</li>
+            <li>Confiança sem drama</li>
+            <li>Conselhos de verdade</li>
+            <li>Sonhos compartilhados</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h4>Promessas de irmões</h4>
+          <ul class="list">
+            <li>Falar a real, sempre</li>
+            <li>Comemorar cada vitória</li>
+            <li>Apoiar nos dias nublados</li>
+            <li>Lealdade acima de tudo</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Momentos -->
+    <section id="momentos" class="tab-panel" role="tabpanel" aria-labelledby="tab-momentos">
+      <article class="card">
+        <h3>Momentos que viraram história</h3>
+        <div class="gallery">
+          <div class="ph">print de riso</div>
+          <div class="ph">segredo guardado</div>
+          <div class="ph">meme interno</div>
+          <div class="ph">conquista juntos</div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Qualidades -->
+    <section id="qualidades" class="tab-panel" role="tabpanel" aria-labelledby="tab-qualidades">
+      <div class="grid-3">
+        <article class="card kudo">
+          <h4>Lealdade</h4>
+          <p>Estão sempre presentes. Um porto seguro.</p>
+        </article>
+        <article class="card kudo">
+          <h4>Respeito</h4>
+          <p>Sabem o valor de ouvir e entender.</p>
+        </article>
+        <article class="card kudo">
+          <h4>Parceria</h4>
+          <p>Topam a missão — da risada à pep talk.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Mural -->
+    <section id="mural" class="tab-panel" role="tabpanel" aria-labelledby="tab-mural">
+      <article class="card">
+        <h3>Deixe um recado para eles</h3>
+        <form id="form-mural" class="mural-form">
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" maxlength="40" required />
+          <textarea id="mensagem" name="mensagem" placeholder="Escreva algo legal…" rows="3" maxlength="200" required></textarea>
+          <button type="submit" class="btn">Enviar</button>
+        </form>
+        <div id="mural-lista" class="mural-lista" aria-live="polite"></div>
+      </article>
+    </section>
+  </main>
+
+  <button class="scroll-top" aria-label="Voltar ao topo">↑</button>
+
+  <footer class="site-footer">
+    Feito com 💜 por amigos que acreditam em amizades-irmãs.
+  </footer>
+
+  <script src="script.js"></script>
+  <div class="card">
+  <img src="kuromi.gif" alt="gif personalizado" class="gif">
+</div>
+</body>
+</html>
